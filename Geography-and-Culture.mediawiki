@@ -1,4 +1,4 @@
-https://github.com/luthor-hobby/dandd-campaign/blob/master/maps/states_worldmap.png?raw=true
+[[https://github.com/luthor-hobby/dandd-campaign/raw/master/maps/states_worldmap.png]]
 
 ==== The East ====
 *[[Telor]]
