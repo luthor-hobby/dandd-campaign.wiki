@@ -1,4 +1,8 @@
+
+'''States'''
 [[https://github.com/luthor-hobby/dandd-campaign/raw/master/maps/states_worldmap.png]]
+'''Elevation'''
+[[https://github.com/luthor-hobby/dandd-campaign/raw/master/maps/elevation_worldmap.png]]
 
 ==== The East ====
 *[[Telor]]
