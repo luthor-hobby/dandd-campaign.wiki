@@ -1,4 +1,5 @@
 
+==== The East ====
 *[[Telor]]
 *[[Dalia]]
 *[[Agdu]]
@@ -6,11 +7,13 @@
 *[[Anaia]]
 *[[Jemia]]
 *[[Cenadar]]
-
 *[[Kiskeres]]
+
+==== The Isthmus ====
 *[[Dendemurh]]
 *[[Kaho]]
 
+==== The West ====
 *[[Stavik]]
 *[[Himlar]]
 *[[Nythe]]
