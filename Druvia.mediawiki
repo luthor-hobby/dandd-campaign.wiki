@@ -1,9 +1,11 @@
 == The Principality of Druvia ==
 
+[[https://github.com/luthor-hobby/dandd-campaign/raw/master/maps/druvia.png]]
+
 === Geography ===
 
-Druvia's nominal territory encompasses the entire 188 thousand square miles of the Druvian peninsula. The southern and western reaches of Druvia, however, are composed primarily of taiga and glacial landscapes inhospitable to civilization and most of its population is concentrated in the grasslands and forested flatland of northern Druvia.
+Druvia's nominal territory encompasses the entirety of the 188 thousand square mile Druvian peninsula. The southern and western reaches of the peninsula, however, are dominated by taiga and glacial landscapes inhospitable to civilization, so that most of Druvia's population is concentrated in its northern grasslands and forested flatlands.
 
-It is here, in the north, that it shares a sometimes-contested border with the [[Telor|Telorian Empire]] to the north and its principality of [[Agdu]] to the Northeast.
+It is here, in the north, that Druvia shares a sometimes-contested border with the [[Telor|Telorian Empire]] and its principality of [[Agdu]].
 
-Its west coast faces the Gulf of Leibrid, and its east coast faces Sorough bay and the Searen Sea. The southern stretches of the Druvian coastline are largely impassable from late fall to early spring.
+Druvia's west coast faces the Gulf of Leibrid, and its eastern coast includes Sorough bay on the Searen Sea. The southern stretches of the Druvian coastline are largely impassable from late fall to early spring.
